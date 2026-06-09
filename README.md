@@ -1,3 +1,4 @@
+<samp>
 hi, i'm rahul
 
 cs undergrad. learning. breaking. fixing.
@@ -9,3 +10,4 @@ stack <br>
 `c` `c++` `python` `js` `ts` `react` `next.js` `node.js` `express` `tailwind` `redis` `websockets` `fastapi` `mcp` `git` `linux` `nvim`
 
 [portfolio](https://crypticsaiyan.github.io)&nbsp;&nbsp;[linkedin](https://linkedin.com/in/rahuljoshidev)
+</samp>
